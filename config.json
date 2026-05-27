@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggersave",
+        "uuid": 8810298,
+        "checksum": "t22ne"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
